@@ -1,0 +1,5 @@
+.metadata/
+bin/
+*.class
+hs_err_pid*.log
+*.log
